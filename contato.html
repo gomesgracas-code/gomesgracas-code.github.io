@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Maria Gomes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="nav-wrap">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">M</span>
+            <span class="brand-name">
+                Maria Gomes
+                <small>CIRURGIA PLÁSTICA</small>
+            </span>
+        </a>
+
+        <nav class="nav">
+            <a href="index.html">Início</a>
+            <a href="sobre.html">Sobre mim</a>
+            <a href="trajetoria.html">Trajetória</a>
+            <a class="contact-link active" href="contato.html">Contato</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <section class="page-hero">
+        <div class="container">
+            <div class="eyebrow">Conexões</div>
+            <h1>Entre em contato</h1>
+            <p>
+                Um espaço de apresentação e comunicação
+                para este projeto de perfil profissional futuro.
+            </p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container contact-grid">
+
+            <div class="contact-copy">
+                <div class="eyebrow">Vamos conversar</div>
+
+                <h2>
+                    Todo sonho também se constrói
+                    com boas conexões.
+                </h2>
+
+                <p>
+                    Este formulário faz parte do projeto acadêmico
+                    e demonstra como seria uma página de contato profissional.
+                </p>
+
+                <div class="contact-detail">
+                    <b>Nome profissional</b>
+                    Maria Gomes
+                </div>
+
+                <div class="contact-detail">
+                    <b>Área de interesse</b>
+                    Medicina · Cirurgia Plástica
+                </div>
+
+                <div class="contact-detail">
+                    <b>Objetivo</b>
+                    Construir uma trajetória pautada pela ética e pelo cuidado.
+                </div>
+            </div>
+
+            <form class="form-card"
+                  onsubmit="event.preventDefault(); alert('Mensagem demonstrativa preenchida!');">
+
+                <h3>Envie uma mensagem</h3>
+
+                <div class="form-row">
+
+                    <div class="field">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome"
+                               placeholder="Seu nome" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email"
+                               placeholder="voce@email.com" required>
+                    </div>
+
+                </div>
+
+                <div class="field">
+                    <label for="assunto">Assunto</label>
+
+                    <select id="assunto" required>
+                        <option value="">Selecione um assunto</option>
+                        <option>Apresentação profissional</option>
+                        <option>Projeto acadêmico</option>
+                        <option>Outro assunto</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="mensagem">Mensagem</label>
+
+                    <textarea id="mensagem"
+                              placeholder="Escreva sua mensagem..."
+                              required></textarea>
+                </div>
+
+                <button class="btn" type="submit">
+                    Enviar mensagem
+                </button>
+
+                <p class="form-note">
+                    Formulário demonstrativo para fins acadêmicos.
+                </p>
+
+            </form>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="container footer-inner">
+        <div>
+            <div class="footer-brand">Dra. Maria Gomes</div>
+            <p>Um sonho construído com propósito, dedicação e cuidado.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="index.html">Início</a>
+            <a href="sobre.html">Sobre mim</a>
+            <a href="trajetoria.html">Trajetória</a>
+            <a href="contato.html">Contato</a>
+        </div>
+    </div>
+
+    <div class="container">
+        <p class="disclaimer">
+            Projeto acadêmico de perfil profissional futuro.
+        </p>
+    </div>
+</footer>
+
+</body>
+</html>
